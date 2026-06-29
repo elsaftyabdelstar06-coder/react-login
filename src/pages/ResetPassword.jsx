@@ -15,7 +15,7 @@ function ResetPassword() {
         <div className="w-[576px]  ml-[470px] mt-[73px] ">
   <h2
     
-    className=" mb-[1px] text-sm font-medium text-[18px] leading-[100%] mt-[57px]"
+    className=" mb-[1px] text-sm font-medium text-[18px] leading-[100%] mt-[57px] text-[#222222]"
   >
     Password
   </h2>
@@ -32,6 +32,7 @@ function ResetPassword() {
       sm:py-3
       rounded-lg
       bg-white
+      text-[#22222290]
       border
       border-gray-300
       outline-none
@@ -53,7 +54,7 @@ function ResetPassword() {
     <div className="w-[576px]  ml-[470px]  ">
   <h2
     
-    className=" mb-[8px] text-sm font-medium text-[18px] leading-[100%] mt-[24px]"
+    className=" mb-[8px] text-sm font-medium text-[18px] leading-[100%] mt-[24px] text-[#222222]"
   >
    Confirm password
   </h2>
@@ -70,6 +71,7 @@ function ResetPassword() {
       sm:py-3
       rounded-lg
       bg-white
+      text-[#22222290]
       border
       border-gray-300
       outline-none
@@ -89,7 +91,7 @@ function ResetPassword() {
 
 <div className="flex flex-nowrap ml-[470px] gap-[5px] mt-[16px] leading-[100%] font-Regular" style={{fontFamily: 'Fraunces'}}>
 
-<label className="flex items-center gap-2 text-[16px]">
+<label className="flex items-center gap-2 text-[16px] text-[#22222290]">
 
       <input
 

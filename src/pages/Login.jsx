@@ -12,7 +12,7 @@ const[rememberMe,setRememberMe]=useState(false);
 <div className="w-[576px] h-[54px] ml-[470px] mt-[40px] ">
   <h2
     htmlFor="input-base"
-    className="block mb-[8px] text-sm font-medium text-[18px] leading-[100%]"
+    className="block mb-[8px] text-[#222222] text-sm font-medium text-[18px] leading-[100%]"
   >
     Email
   </h2>
@@ -28,6 +28,7 @@ const[rememberMe,setRememberMe]=useState(false);
       sm:py-3
       rounded-lg
       bg-white
+      text-[#22222280]
       border
       border-gray-300
       outline-none
@@ -44,7 +45,7 @@ const[rememberMe,setRememberMe]=useState(false);
 <div className="w-[576px]  ml-[470px]  ">
   <h2
     
-    className=" mb-[1px] text-sm font-medium text-[18px] leading-[100%] mt-[57px]"
+    className=" mb-[1px] text-[#222222] text-sm font-medium text-[18px] leading-[100%] mt-[57px]"
   >
     Password
   </h2>
@@ -61,6 +62,7 @@ const[rememberMe,setRememberMe]=useState(false);
       sm:py-3
       rounded-lg
       bg-white
+      text-[#22222280]
       border
       border-gray-300
       outline-none
@@ -79,7 +81,7 @@ const[rememberMe,setRememberMe]=useState(false);
 
 <div className="flex justify-between ml-[470px] mt-[16px] leading-[100%] font-Regular">
 
-<label className="flex items-center gap-2 text-[14px]">
+<label className="flex items-center gap-2 text-[14px] text-[#222222]">
 
       <input
 
@@ -108,23 +110,30 @@ const[rememberMe,setRememberMe]=useState(false);
 </div>
 
 <div className="flex flex-nowrap ml-[650px] gap-[4px] mt-[40px]">
-  <h4 className="text-[18px] font-Regular leading-[100%] ">Don’t have an account?</h4>
+  <h4 className="text-[18px] font-Regular leading-[100%] text-[#222222] ">Don’t have an account?</h4>
 <a href="/Signup" className="text-[#D9176C] text-[18px] font-SemiBold leading-[100%] " style={{fontFamily: 'Fraunces'}}>Sign up</a>
 </div>
 
-<div className="ml-[750px] mt-[60px] text-[18px] font-Regular leading-[100%] text-[#00000090]">or</div>
+
+
+<div className="flex items-center my-8">
+
+  <div className="flex-1 h-[2px] bg-gray-300"></div>
+  <span className="px-4 text-[18px] font-sans text-[#222222]">or</span>
+  <div className="flex-1 h-[2px] bg-gray-300"></div>
+</div>
 
 
 <div className="flex w-[576px] h-[48px] ml-[470px] mt-[50px] gap-[10px] rounded-lg bg-[#ffffff] font-Regular
   hover:shadow-xl hover:scale-95 transition-all duration-700">
     <img src="/public/logos_google-icon.svg" alt="" className="w-[30px]  ml-[200px] py-[13px]  items-center  "/>
-  <h2 className="  text-[18px] items-center pt-[12px] "style={{fontFamily: 'Fraunces'}} >Login with Google</h2>
+  <h2 className="  text-[18px] items-center pt-[12px] text-[#222222] "style={{fontFamily: 'Fraunces'}} >Login with Google</h2>
 </div>
 
 <div className="flex w-[576px] h-[48px] ml-[470px] mt-[12px] gap-[10px] rounded-lg bg-[#ffffff] font-Regular
   hover:shadow-xl hover:scale-95 transition-all duration-700">
     <img src="/public/Group.svg" alt="" className="w-[30px]  ml-[200px] py-[13px]  items-center  "/>
-  <h2 className="  text-[18px] items-center pt-[12px] "style={{fontFamily: 'Fraunces'}} >Login with Facebook</h2>
+  <h2 className="  text-[18px] items-center pt-[12px] text-[#222222] "style={{fontFamily: 'Fraunces'}} >Login with Facebook</h2>
 </div>
 </div>
   );

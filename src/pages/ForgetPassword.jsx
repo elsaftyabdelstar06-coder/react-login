@@ -12,7 +12,7 @@ function ForgetPassword() {
   <div className="w-[576px] h-[54px] ml-[470px] mt-[73px] ">
   <h2
     htmlFor="input-base"
-    className="block mb-[8px] text-sm font-medium text-[18px] leading-[100%]"
+    className="block mb-[8px] text-sm font-medium text-[18px] leading-[100%] text-[#222222]"
   >
     Email
   </h2>
@@ -28,6 +28,7 @@ function ForgetPassword() {
       sm:py-3
       rounded-lg
       bg-white
+      text-[#22222290]
       border
       border-gray-300
       outline-none

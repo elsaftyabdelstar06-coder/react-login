@@ -35,7 +35,7 @@ function VerifyPassword() {
         </p>
       </div>
 
-      <div className="flex justify-center gap-[30px] mt-[60px] px-[564px]">
+      <div className="flex justify-center gap-[30px] mt-[60px] px-[564px] text-[#222222]">
         {[0, 1, 2, 3].map((index) => (
           <input
             key={index}
@@ -64,7 +64,7 @@ function VerifyPassword() {
       </div>
 
       <div className="flex flex-nowrap ml-[630px] gap-[4px] mt-[40px]">
-        <h4 className="text-[18px] font-Regular leading-[100%]">
+        <h4 className="text-[18px] font-Regular leading-[100%] text-[#222222]">
           Didn’t receive a code?
         </h4>
 

@@ -12,7 +12,7 @@ const[rememberMe,setRememberMe]=useState(false);
   
       <h2
     htmlFor="input-base"
-    className="block mb-[8px] text-sm font-medium text-[18px] leading-[100%]"
+    className="block mb-[8px] text-sm font-medium text-[18px] leading-[100%] text-[#222222]"
   >
 First Name 
   </h2>
@@ -28,6 +28,7 @@ First Name
       sm:py-3
       rounded-lg
       bg-white
+      text-[#22222280]
       border
       border-gray-300
       outline-none
@@ -44,7 +45,7 @@ First Name
 
       <h2
     htmlFor="input-base"
-    className="block mb-[8px] text-sm font-medium text-[18px] leading-[100%]"
+    className="block mb-[8px] text-sm font-medium text-[18px] leading-[100%] text-[#222222]"
   >
 Last Name
   </h2>
@@ -60,6 +61,8 @@ Last Name
       sm:py-3
       rounded-lg
       bg-white
+            text-[#22222280]
+
       border
       border-gray-300
       outline-none
@@ -80,7 +83,7 @@ Last Name
 <div className="w-[576px] h-[54px] ml-[470px] mt-[40px] ">
   <h2
     htmlFor="input-base"
-    className="block mb-[8px] text-sm font-medium text-[18px] leading-[100%]"
+    className="block mb-[8px] text-sm font-medium text-[18px] leading-[100%]  text-[#222222]"
   >
     Email
   </h2>
@@ -96,6 +99,8 @@ Last Name
       sm:py-3
       rounded-lg
       bg-white
+            text-[#22222280]
+
       border
       border-gray-300
       outline-none
@@ -112,7 +117,7 @@ Last Name
 <div className="w-[576px]  ml-[470px]  ">
   <h2
     
-    className=" mb-[8px] text-sm font-medium text-[18px] leading-[100%] mt-[50px]"
+    className=" mb-[8px] text-sm font-medium text-[18px] leading-[100%] mt-[50px] text-[#222222]"
   >
     Password
   </h2>
@@ -129,6 +134,8 @@ Last Name
       sm:py-3
       rounded-lg
       bg-white
+            text-[#22222280]
+
       border
       border-gray-300
       outline-none
@@ -148,7 +155,7 @@ Last Name
     <div className="w-[576px]  ml-[470px]  ">
   <h2
     
-    className=" mb-[8px] text-sm font-medium text-[18px] leading-[100%] mt-[24px]"
+    className=" mb-[8px] text-sm font-medium text-[18px] leading-[100%] mt-[24px] text-[#222222]"
   >
    Confirm password
   </h2>
@@ -165,6 +172,8 @@ Last Name
       sm:py-3
       rounded-lg
       bg-white
+            text-[#22222280]
+
       border
       border-gray-300
       outline-none
@@ -184,7 +193,7 @@ Last Name
 
 <div className="flex flex-nowrap ml-[470px] gap-[5px] mt-[16px] leading-[100%] font-Regular" style={{fontFamily: 'Fraunces'}}>
 
-<label className="flex items-center gap-2 text-[16px]">
+<label className="flex items-center gap-2 text-[16px] text-[#222222]">
 
       <input
 
@@ -213,23 +222,29 @@ Last Name
 </div>
 
 <div className="flex flex-nowrap ml-[650px] gap-[4px] mt-[40px]">
-  <h4 className="text-[18px] font-Regular leading-[100%] ">Don’t have an account?</h4>
+  <h4 className="text-[18px] font-Regular leading-[100%] text-[#222222]">Already have an account?</h4>
 <a href="/Login" className="text-[#D9176C] text-[18px] font-SemiBold leading-[100%] " style={{fontFamily: 'Fraunces'}}>Login</a>
 </div>
 
-<div className="ml-[750px] mt-[60px] text-[18px] font-Regular leading-[100%] text-[#00000090]">or</div>
+
+<div className="flex items-center my-8">
+
+  <div className="flex-1 h-[2px] bg-gray-300"></div>
+  <span className="px-4 text-[18px] font-sans text-[#222222]">or</span>
+  <div className="flex-1 h-[2px] bg-gray-300"></div>
+</div>
 
 
 <div className="flex w-[576px] h-[48px] ml-[470px] mt-[50px] gap-[10px] rounded-lg bg-[#ffffff] font-Regular
   hover:shadow-xl hover:scale-95 transition-all duration-700">
     <img src="/public/logos_google-icon.svg" alt="" className="w-[30px]  ml-[200px] py-[13px]  items-center  "/>
-  <h2 className="  text-[18px] items-center pt-[12px] "style={{fontFamily: 'Fraunces'}} >Sign Up with Google</h2>
+  <h2 className="  text-[18px] items-center pt-[12px] text-[#222222] "style={{fontFamily: 'Fraunces'}} >Sign Up with Google</h2>
 </div>
 
 <div className="flex w-[576px] h-[48px] ml-[470px] mt-[12px] gap-[10px] rounded-lg bg-[#ffffff] font-Regular
   hover:shadow-xl hover:scale-95 transition-all duration-700">
     <img src="/public/Group.svg" alt="" className="w-[30px]  ml-[200px] py-[13px]  items-center  "/>
-  <h2 className="  text-[18px] items-center pt-[12px] "style={{fontFamily: 'Fraunces'}} >Sign Up with Facebook</h2>
+  <h2 className="  text-[18px] items-center pt-[12px] text-[#222222] "style={{fontFamily: 'Fraunces'}} >Sign Up with Facebook</h2>
 </div>
 
   </section>

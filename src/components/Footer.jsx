@@ -18,7 +18,7 @@ function Footer() {
    
           <ul className="flex  gap-[24px] text-[#ffffff] text-[18px] leading-[100%] font-semibold  ">
       <li className="hover:text-purple-500  transition relative pb-1 after:content-[''] after:absolute after:right-0 after:bottom-0 after:h-[2px] after:w-0 after:bg-[#A78BFA] after:transition-all after:duration-300 hover:after:w-full"><a href="Home">Home</a></li>
-      <li className="hover:text-purple-500  transition relative pb-1 after:content-[''] after:absolute after:right-0 after:bottom-0 after:h-[2px] after:w-0 after:bg-[#A78BFA] after:transition-all after:duration-300 hover:after:w-full"><a href="#">Books</a></li>
+      <li className="hover:text-purple-500  transition relative pb-1 after:content-[''] after:absolute after:right-0 after:bottom-0 after:h-[2px] after:w-0 after:bg-[#A78BFA] after:transition-all after:duration-300 hover:after:w-full"><a href="">Books</a></li>
       <li className="hover:text-purple-500 transition relative pb-1 after:content-[''] after:absolute after:right-0 after:bottom-0 after:h-[2px] after:w-0 after:bg-[#A78BFA] after:transition-all after:duration-300 hover:after:w-full"><a href="#">About us</a></li>
     </ul>
 

@@ -12,7 +12,7 @@ function Navbar() {
     <div className="flex items-center gap-[8px]">
 <img src="/public/Vector (3).svg" alt="" />
       <h1 className="text-[16px] leading-[100%] font-Regular mr-[24px]" >
-        Bookstop
+        Bookshop
       </h1>
     
     <div className="h-8 w-[2px] bg-[#ffffff77]"></div>
@@ -20,7 +20,7 @@ function Navbar() {
     {/* Links */}
     <ul className="flex  gap-[40px] text-[#ffffff] text-[18px] leading-[100%] font-semibold ml-[24px]  ">
       <li className="hover:text-purple-500  transition relative pb-1 after:content-[''] after:absolute after:right-0 after:bottom-0 after:h-[2px] after:w-0 after:bg-[#A78BFA] after:transition-all after:duration-300 hover:after:w-full"><a href="Home">Home</a></li>
-      <li className="hover:text-purple-500  transition relative pb-1 after:content-[''] after:absolute after:right-0 after:bottom-0 after:h-[2px] after:w-0 after:bg-[#A78BFA] after:transition-all after:duration-300 hover:after:w-full"><a href="#">Books</a></li>
+      <li className="hover:text-purple-500  transition relative pb-1 after:content-[''] after:absolute after:right-0 after:bottom-0 after:h-[2px] after:w-0 after:bg-[#A78BFA] after:transition-all after:duration-300 hover:after:w-full"><a href="Books">Books</a></li>
       <li className="hover:text-purple-500 transition relative pb-1 after:content-[''] after:absolute after:right-0 after:bottom-0 after:h-[2px] after:w-0 after:bg-[#A78BFA] after:transition-all after:duration-300 hover:after:w-full"><a href="#">About us</a></li>
     </ul>
 </div>

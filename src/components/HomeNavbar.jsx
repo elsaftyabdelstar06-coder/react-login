@@ -22,7 +22,7 @@ function HomeNavbar() {
           
             <div className="flex items-center gap-[8px]">
               <img src="/Vector (3).svg" alt="logo" />
-              <h1 className="text-[16px] font-normal">Bookstop</h1>
+              <h1 className="text-[16px] font-normal">Bookshop</h1>
             </div>
 
             <div className="h-8 w-[2px] bg-[#ffffff77] mx-[24px]"></div>
@@ -30,11 +30,11 @@ function HomeNavbar() {
           
             <ul className="flex gap-[40px] text-[18px] font-semibold">
               <li className="relative pb-1 hover:text-purple-400 transition after:content-[''] after:absolute after:right-0 after:bottom-0 after:h-[2px] after:w-0 after:bg-purple-400 after:transition-all after:duration-300 hover:after:w-full">
-                <a href="#">Home</a>
+                <a href="Home">Home</a>
               </li>
 
               <li className="relative pb-1 hover:text-purple-400 transition after:content-[''] after:absolute after:right-0 after:bottom-0 after:h-[2px] after:w-0 after:bg-purple-400 after:transition-all after:duration-300 hover:after:w-full">
-                <a href="#">Books</a>
+                <a href="Books">Books</a>
               </li>
 
               <li className="relative pb-1 hover:text-purple-400 transition after:content-[''] after:absolute after:right-0 after:bottom-0 after:h-[2px] after:w-0 after:bg-purple-400 after:transition-all after:duration-300 hover:after:w-full">

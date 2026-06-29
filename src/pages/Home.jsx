@@ -170,7 +170,7 @@ function Home() {
         <p className="text-[#22222280] text-[16px] leading-[22px] font-Regular">
           Author:
           <span className="text-[#000000]">
-            {" "} Debbie Berne
+            {""} Debbie Berne
           </span>
         </p>
 
@@ -260,7 +260,7 @@ function Home() {
     <img src="/public/Arrow - Left 2.svg" alt="" />
   </button>
 
-  {/* الكروت */}
+
   <div className="flex gap-[40px] mt-[80px]">
 
 
@@ -437,7 +437,7 @@ function Home() {
   </svg>
 
   <div className="absolute inset-0  ml-[30px] flex items-center justify-center">
-    <h1 className="text-[35px] font-bold">30:00:00</h1>
+    <h1 className="text-[35px] text-[#000000] font-bold">30:00:00</h1>
   </div>
 
   <div className="absolute left-1/2 bottom-[16px] -translate-x-1/2 w-5 h-5 rounded-full bg-[#C23B8A]" />
